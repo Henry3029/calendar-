@@ -1,0 +1,30 @@
+
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+  }
+
+  #monthtitle {
+    margin-bottom: 20px;
+  }
+
+  #calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* 7 columns like a real calendar */
+    gap: 5px;
+    max-width: 350px;
+    margin: 20px auto;
+  }
+
+  #calendar div {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  #calendar div:hover {
+    background: #d1e7ff;
+    cursor: pointer;
+  }
